@@ -1,0 +1,31 @@
+doctor-appointment/
+│
+├── index.html          # Homepage
+├── style.css          # Homepage styles
+│
+├── login-patient.html # Patient login page
+├── login-patient.css  # Patient login styles
+│
+├── login-doctor.html  # Doctor login page
+├── login-doctor.css   # Doctor login styles
+│
+├── register.html      # Registration page
+├── register.css       # Registration styles
+│
+├── dashboard-patient.html # Patient dashboard
+├── dashboard-patient.css  # Patient dashboard styles
+│
+├── dashboard-doctor.html  # Doctor dashboard
+├── dashboard-doctor.css   # Doctor dashboard styles
+│
+├── book-appointment.html  # Book appointment page
+├── book-appointment.css   # Book appointment styles
+│
+├── appointment-history.html # Appointment history page
+├── appointment-history.css  # Appointment history styles
+│
+├── doctor-profile.html     # Doctor profile page
+├── doctor-profile.css      # Doctor profile styles
+│
+└── patient-profile.html    # Patient profile page
+└── patient-profile.css     # Patient profile styles

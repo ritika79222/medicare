@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctor Login - MediCare</title>
+    <link rel="stylesheet" href="login-doctor.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="login-container">
+        <div class="login-left">
+            <div class="login-header">
+                <h1><i class="fas fa-stethoscope"></i> MediCare</h1>
+                <p>Doctor Login - Access your professional dashboard</p>
+            </div>
+            
+            <form class="login-form" id="doctorLoginForm">
+                <div class="form-group">
+                    <label for="doctor-id"><i class="fas fa-user-md"></i> Doctor ID</label>
+                    <input type="text" id="doctor-id" placeholder="Enter your Doctor ID" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="password"><i class="fas fa-lock"></i> Password</label>
+                    <input type="password" id="password" placeholder="Enter your password" required>
+                </div>
+                
+                <div class="form-options">
+                    <div class="remember-me">
+                        <input type="checkbox" id="remember">
+                        <label for="remember">Remember me</label>
+                    </div>
+                    <a href="#" class="forgot-password">Forgot Password?</a>
+                </div>
+                
+                <!-- Login Button -->
+                <button type="submit" class="btn-login">Login as Doctor</button>
+                
+                <div class="login-footer">
+                    <p>Don't have a doctor account? <a href="register.html">Register here</a></p>
+                    <p>Are you a patient? <a href="login-patient.html">Patient Login</a></p>
+                    <p><a href="index.html"><i class="fas fa-arrow-left"></i> Back to Home</a></p>
+                </div>
+            </form>
+        </div>
+        
+        <div class="login-right">
+            <div class="right-content">
+                <h2>Doctor Portal Features</h2>
+                <div class="features">
+                    <div class="feature">
+                        <i class="fas fa-calendar-check"></i>
+                        <h3>Appointment Management</h3>
+                        <p>Manage your schedule and appointments efficiently</p>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-users"></i>
+                        <h3>Patient Records</h3>
+                        <p>Access complete patient history and medical records</p>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-prescription"></i>
+                        <h3>E-Prescriptions</h3>
+                        <p>Create and send digital prescriptions to patients</p>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-chart-line"></i>
+                        <h3>Analytics</h3>
+                        <p>View insights about your practice and patient trends</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Handle form submission
+        document.getElementById('doctorLoginForm').addEventListener('submit', function(e) {
+            e.preventDefault(); // Prevent actual form submission
+            
+            // Get form values
+            const doctorId = document.getElementById('doctor-id').value;
+            const password = document.getElementById('password').value;
+            
+            // Simple validation
+            if (doctorId && password) {
+                // For demo purposes, always redirect to dashboard
+                // In real app, you would validate credentials here
+                window.location.href = 'dashboard-doctor.html';
+            } else {
+                alert('Please enter both Doctor ID and Password');
+            }
+        });
+    </script>
+</body>
+</html>
